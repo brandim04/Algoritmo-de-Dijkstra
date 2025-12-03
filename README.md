@@ -30,4 +30,4 @@ O projeto implementa o **algoritmo de Dijkstra**, que encontra o caminho mais cu
 - Pode ser integrado a grafos genéricos para visualização e testes práticos.
 
 ## 🎥 Vídeo de Explicação
-[Assista à explicação do projeto](COLE_AQUI_O_LINK_DO_VIDEO)
+[Assista à explicação do projeto](https://youtu.be/V2ImKnvdD4U)
